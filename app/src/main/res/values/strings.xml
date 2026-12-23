@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">JEOLEE WORDLE</string>
-    <string name="app_description">In normal Wordle, words are chosen at random with no hints and no reason behind them. In JeoLee Wordle, every Daily Mode puzzle is a classic 5-letter JeoLee word, while the 6 Worlds span 4 to 12 letters from real JeoLee moments, Filipino phrases, and inside jokes—plus unlimited Practice Mode rounds with everyday English &amp; Tagalog words!</string>
-    <string name="developer">jl_wordle</string>
-    <string name="website">https://jeoleewordle.pages.dev/</string>
-</resources>
